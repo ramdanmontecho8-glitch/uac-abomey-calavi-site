@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta name="description" content="Découvrez l'Université d'Abomey-Calavi : ses domaines de formation, son campus et la vie universitaire au Bénin.">
+  <title>Université d'Abomey-Calavi — Savoir, servir, bâtir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>Université d'Abomey-Calavi <span class="topbar__separator">·</span> République du Bénin</p>
+      <a href="#formations">Découvrir nos formations <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#accueil" aria-label="Université d'Abomey-Calavi, accueil">
+        <img class="brand__logo" src="images/logo-uac.webp" alt="">
+        <span class="brand__text">
+          <strong>UNIVERSITÉ</strong>
+          <span>D'ABOMEY-CALAVI</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Ouvrir le menu</span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+
+      <nav class="navigation" id="primary-navigation" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#universite">L'Université</a>
+        <a href="#formations">Formations</a>
+        <a href="#campus">Le campus</a>
+        <a class="navigation__cta" href="#orientation">S'orienter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__rule"></span> Le savoir en mouvement</p>
+          <h1>Apprendre aujourd'hui.<br><span>Bâtir demain.</span></h1>
+          <p class="hero__description">
+            Au cœur du Bénin, l'Université d'Abomey-Calavi accompagne les idées,
+            les talents et les ambitions qui font avancer la société.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#formations">Explorer les formations <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#universite">Découvrir l'UAC <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero__note">
+            <span class="hero__note-mark" aria-hidden="true">✳</span>
+            <span>Un campus ouvert sur le monde,<br>ancré dans les réalités africaines.</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__image-frame">
+            <img src="images/campus-entree.webp" alt="Entrée du campus de l'Université d'Abomey-Calavi" fetchpriority="high">
+          </div>
+          <div class="hero__image-card">
+            <img src="images/campus-batiment.webp" alt="Bâtiment universitaire sur le campus de l'UAC">
+            <span>Un campus, mille perspectives</span>
+          </div>
+          <span class="hero__stamp" aria-hidden="true">UAC<br><small>CALAVI</small></span>
+        </div>
+      </div>
+      <div class="hero__bottom container">
+        <span>06° 26' N&nbsp; · &nbsp;02° 21' E</span>
+        <span>Abomey-Calavi, Bénin</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="universite">
+      <div class="container intro__grid">
+        <div class="section-label">
+          <span>01</span>
+          <span>Notre université</span>
+        </div>
+        <div class="intro__content">
+          <h2>Un lieu où les connaissances <em>ouvrent des chemins.</em></h2>
+          <div class="intro__bottom">
+            <p>
+              L'Université d'Abomey-Calavi est un établissement public d'enseignement
+              supérieur et de recherche. Elle réunit une communauté universitaire
+              engagée dans la transmission des savoirs et la formation des générations futures.
+            </p>
+            <a class="round-link" href="#campus" aria-label="Découvrir le campus"><span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="study section" id="formations">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-label"><span>02</span><span>Apprendre &amp; progresser</span></div>
+            <h2>Des savoirs pour <em>aller plus loin.</em></h2>
+          </div>
+          <p>Explorez quelques grands domaines d'études présents à l'UAC. Les parcours et conditions d'accès varient selon les établissements.</p>
+        </div>
+
+        <div class="study__grid">
+          <article class="study-card study-card--green">
+            <span class="study-card__number">01</span>
+            <span class="study-card__icon" aria-hidden="true">⌘</span>
+            <h3>Sciences &amp; technologies</h3>
+            <p>Comprendre le monde, expérimenter et concevoir les solutions de demain.</p>
+            <a href="#orientation" aria-label="En savoir plus sur les sciences et technologies">En savoir plus <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="study-card study-card--cream">
+            <span class="study-card__number">02</span>
+            <span class="study-card__icon" aria-hidden="true">文</span>
+            <h3>Lettres &amp; sciences humaines</h3>
+            <p>Explorer les langues, les cultures et les dynamiques de nos sociétés.</p>
+            <a href="#orientation" aria-label="En savoir plus sur les lettres et sciences humaines">En savoir plus <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="study-card study-card--gold">
+            <span class="study-card__number">03</span>
+            <span class="study-card__icon" aria-hidden="true">⚖</span>
+            <h3>Droit &amp; sciences politiques</h3>
+            <p>Se former aux institutions, au droit et aux enjeux de la vie publique.</p>
+            <a href="#orientation" aria-label="En savoir plus sur le droit et les sciences politiques">En savoir plus <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="study-card study-card--light">
+            <span class="study-card__number">04</span>
+            <span class="study-card__icon" aria-hidden="true">↗</span>
+            <h3>Économie &amp; gestion</h3>
+            <p>Analyser les échanges et développer des compétences pour entreprendre.</p>
+            <a href="#orientation" aria-label="En savoir plus sur l'économie et la gestion">En savoir plus <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="study__disclaimer">Présentation indicative — consultez les établissements de l'UAC pour les informations officielles sur les filières.</p>
+      </div>
+    </section>
+
+    <section class="campus section" id="campus">
+      <div class="container campus__grid">
+        <div class="campus__visual">
+          <img class="campus__main-image" src="images/campus-administration.webp" alt="Vue d'un bâtiment universitaire à Abomey-Calavi" loading="lazy">
+          <div class="campus__image-caption"><span>Un campus en évolution</span><span aria-hidden="true">✳</span></div>
+          <img class="campus__seal" src="images/logo-uac.webp" alt="Emblème de l'Université d'Abomey-Calavi" loading="lazy">
+        </div>
+        <div class="campus__content">
+          <div class="section-label"><span>03</span><span>La vie à l'UAC</span></div>
+          <h2>Bien plus qu'un lieu d'études.</h2>
+          <p>
+            À Abomey-Calavi, les enseignements, la recherche et la vie de campus
+            se rencontrent. Étudiantes et étudiants y construisent leur parcours,
+            partagent leurs idées et prennent part à une communauté vivante.
+          </p>
+          <ul class="campus__list">
+            <li><span>01</span> Une communauté universitaire riche et diverse</li>
+            <li><span>02</span> Des espaces dédiés à l'étude et à la recherche</li>
+            <li><span>03</span> Un environnement au cœur de la vie béninoise</li>
+          </ul>
+          <a class="text-link text-link--dark" href="#orientation">Préparer son orientation <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="orientation" id="orientation">
+      <div class="container orientation__inner">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__rule"></span> Votre prochaine étape</p>
+          <h2>Votre avenir commence<br>par une <em>bonne orientation.</em></h2>
+        </div>
+        <div class="orientation__action">
+          <p>Renseignez-vous auprès des établissements et services compétents de l'UAC pour connaître les filières, les admissions et les démarches à suivre.</p>
+          <a class="button button--light" href="#formations">Voir les domaines d'études <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="orientation__decoration" aria-hidden="true">UAC</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__main">
+      <a class="brand brand--footer" href="#accueil" aria-label="Université d'Abomey-Calavi, retour en haut">
+        <img class="brand__logo" src="images/logo-uac.webp" alt="" loading="lazy">
+        <span class="brand__text"><strong>UNIVERSITÉ</strong><span>D'ABOMEY-CALAVI</span></span>
+      </a>
+      <p>Le savoir en mouvement.<br>Abomey-Calavi, Bénin.</p>
+      <a class="footer__top" href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="current-year"></span> Université d'Abomey-Calavi</span>
+      <span>Une vitrine étudiante non officielle</span>
+    </div>
+  </footer>
+</body>
+</html>
